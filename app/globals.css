@@ -52,3 +52,22 @@ body {
   background: var(--color-accent);
   border-radius: 2px;
 }
+
+/* ── Tipp-Effekt: blinkender Cursor ── */
+
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.typing-cursor {
+  -webkit-text-fill-color: var(--color-accent);
+  color: var(--color-accent);
+  font-weight: 300;
+  margin-left: 0.05em;
+  animation: blink 1s step-end infinite;
+}
